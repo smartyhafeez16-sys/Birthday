@@ -1,6 +1,6 @@
 
 const app=document.getElementById('app');
-const CODE='1818'; // Change this to her secret 4-digit code.
+const CODE='1501'; // Change this to her secret 4-digit code.
 let page=0, pin='', error='', opened=new Set(), photo=0, flavor='Berry', lit=7, extinguished=new Set(), served=false, timer=null;
 const photos=[
  {src:'images/memory1.jpg',title:'The Birthday Star',desc:'Today is all about you, Maryam.',icon:'🌸'},
